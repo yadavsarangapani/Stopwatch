@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Samsung Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="time-section">
+        <div class="main-time" id="mainTime">00:00.00</div>
+        <div class="sub-time" id="subTime">00:00.00</div>
+    </div>
+
+    <div class="lap-header">
+        <span>Lap</span>
+        <span>Lap time</span>
+        <span>Overall time</span>
+    </div>
+
+    <div class="lap-list" id="lapList"></div>
+
+    <div class="buttons">
+        <button id="lapBtn" class="lap-btn">Lap</button>
+        <button id="startBtn" class="start-btn">Start</button>
+        <button id="resetBtn" class="reset-btn">Reset</button>
+    </div>
+
+</div>
+
+<!-- Bottom Navigation -->
+<div class="bottom-nav">
+    <div class="nav-item">⏰<br>Alarm</div>
+    <div class="nav-item">🌍<br>World clock</div>
+    <div class="nav-item active">⏱️<br>Stopwatch</div>
+    <div class="nav-item">⏳<br>Timer</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
